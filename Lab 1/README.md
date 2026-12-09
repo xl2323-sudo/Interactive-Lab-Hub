@@ -1,226 +1,69 @@
-# Recreating the Masters of Interactive Light
+# Lab 1 · Recreating the Masters of Interactive Light
 
-_This project is to be done in teams of 2._
+**Masterwork** — Pepper’s Ghost  
+**Team** — Xie Li (xl2323) and Matthias Corkran (mc3223)
 
-**NAME OF BOTH COLLABORATOR(S) HERE**
+## Part 0 · Know Your Master
 
-**THE MASTERWORK YOU DREW FROM THE HAT:**
+Pepper’s Ghost is a stage illusion popularized by John Henry Pepper in an 1862 performance of Charles Dickens’s *The Haunted Man* at London’s Royal Polytechnic Institution. Pepper adapted an earlier design by Henry Dircks so the effect could work in front of a theater audience. The audience looked through angled glass at the stage while the glass reflected a lit figure hidden from direct view. Raising the light made the ghost appear among the actors, and cutting the light made it disappear.
 
----
+The operator controls what the audience sees by changing the light on the hidden figure. The timing can follow the action on stage, which makes the apparition feel like part of the scene. Stray light and off-axis views can reveal the glass and give away the effect. [Pepper’s Ghost background](https://en.wikipedia.org/wiki/Pepper%27s_ghost)
 
-One way to understand greatness is to look to the greats. Just as painters learn
-the technique and artistry of the old masters by recreating their paintings, so
-too shall we come to understand computer-mediated interaction by recreating the
-interactive masterworks of our time.
+## Part A · Plan
 
-This week, every team will draw a different masterwork from a hat. Some are
-conceptual pieces, some are historical works, some are modern-day products —
-but they all share one thing: **their central mode of interaction is carried by
-light.** Think of Tinker Bell in the original stage production of *Peter Pan*,
-represented by nothing more than a darting circle of light from an off-stage
-mirror. There was no actor playing Tinker Bell; she existed entirely through the
-way the other characters interacted with that light.
+We planned a tabletop version with a black cardboard box, a clear acrylic sheet at roughly 45°, and a phone as the light source. A spectator looks into the open front while a hidden operator controls when the figure appears and disappears. The spectator’s goal is to work out whether the figure is really inside the box. The operator uses the spectator’s attention to decide when to reveal, hold, or remove it.
 
-Your job is to recreate the *interaction* of the piece you drew — not to build a
-museum-grade replica, but to stage the moment that makes it what it is. Someone
-who knows your piece should watch your recreation and recognize it instantly.
-Someone who has never heard of it should walk away understanding what it is
-famous for.
+We used three storyboard iterations to plan the setup and the reveal. Our first version focused on whether the reflection was visible from the front of the box. [Three initial storyboard iterations](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/storyboard.pdf)
 
-You will do this using the interaction staging techniques we will use all semester: a
-storyboard, some acting, a phone standing in as a controllable light (the
-*Tinkerbelle* tool), a hidden human "wizard" driving it, a costume, and a
-recorded video.
+## Part B · Act Out the Interaction
 
-*Make sure you read all the instructions and understand the whole activity
-before starting!*
+Acting out the scene showed us why the background mattered. With too much light behind or around the box, the figure looked like an ordinary reflection. Black construction paper and cardboard were enough for the structure, so we kept the scene small and focused on the viewing angle and the timing of the reveal.
 
-## Prep
+## Part C · Prototype the Light
 
-To start, you will need:
+We lined the box with black paper, mounted the clear sheet diagonally, and positioned the phone so the figure reflected into the box from the spectator’s viewpoint. Our first session used a static image because we were missing the device for remote light control. That let us check the optical setup before adding live cues in the remaster. [Assembly video](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/building.MOV) · [Build photo](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/building.jpg)
 
-1. Read about Git [here](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F).
-2. Set up your own Github "Lab Hub" by forking the [Interactive-Lab-Hub repository](https://github.com/IRL-CT/Interactive-Lab-Hub). To get lab updates, simply use [GitHub's "Sync fork" button](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) when new content is available.
+## Part D · Wizard the Device
 
-3. Set up your `README.md` so it has your name and links to this lab. Learn to
-   format a README [here](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
-4. **Draw your masterwork from the hat and write it at the top of this file.**
-   Whatever you drew is yours — lean into it.
+In the first run-through, one teammate acted with the setup while the operator stayed out of view. In the remaster, the hidden operator used [Tinkerbelle](https://github.com/IRL-CT/tinkerbelle) to control brightness and color live, so the apparition could fade in, hold, or vanish on cue. [First wizarded run-through](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/wizard.mov)
 
-## Materials
+## Part E · Costume the Device (Optional)
 
-For this lab you will need:
+The black enclosure doubled as the set. Its open front gave the spectator a clear view into the scene, while the dark lining helped hide the phone and reduced the light reflected from the background. [Enclosure photo](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/building.jpg)
 
-1. Paper, markers/pens, scissors
-2. A smartphone with a browser that can display a webpage (your stand-in "light")
-3. A computer to host the control webpage
-4. Found objects and materials to **costume your phone so it looks like the
-   device in your masterwork** — doll clothes, a paper lantern, a bottle, foil,
-   a cardboard shell, whatever it takes. Be resourceful.
+## Part F · Record
 
-## Deliverables
+The first video sketch shows how we staged the tabletop reflection and the reveal. It also captures the visible edge of the acrylic, which became one of the main changes in the second week. [First video sketch](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/light-and-interaction.MOV) · [Still from the first prototype](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/ahhhh.jpg)
 
-Submit all of the following in this lab folder of your Lab Hub, as links or
-uploaded files. **Each group member posts their own copy to their own Github repo**, even if the work is
-shared.
+## Part 2 · Remastering the Light
 
-1. A short **research write-up** of your masterwork (what it is, when, who made
-   it, and — most importantly — what the interaction is)
-2. **3 iterated storyboards** of the interaction in the masterwork
-5. A **video sketch** of your prototyped interaction
-6. Any **reflections** on the process
+### Peer feedback
 
-Labs are due on Mondays. Make sure this page is linked from your main class hub
-page.
+| Group | Feedback |
+| --- | --- |
+| [bydemihu](https://github.com/bydemihu/Interactive-Lab-Hub/tree/Fall2026/Lab%201) | Show what the audience experiences and make the viewing-angle limitation clearer. |
+| [neeharavula](https://github.com/neeharavula/Interactive-Lab-Hub/tree/Fall2026/Lab%201) | Darken the room and hide the visible edge of the acrylic. |
+| [Elliot-verified](https://github.com/Elliot-verified/Interactive-Lab-Hub) | Give the ghost more movement or try a larger setup. |
 
----
+### Remastered setup and recording
 
-# The Report
+We darkened the room, adjusted the acrylic and camera angle to hide the sheet’s edge, and controlled the ghost’s brightness and hue live. We also put a lit candle beside the box where it could be seen through the reflection. The jar made the ghost’s transparency visible, and the candle stayed in the frame when the ghost disappeared.
 
-## Part 0. Know Your Master
+| Time | What the viewer sees |
+| --- | --- |
+| 0:00–0:08 | The scene starts dark with the candle visible. |
+| 0:08–0:22 | The ghost fades in and shifts from white toward pink and red. |
+| 0:24–0:37 | The camera moves closer. The colors change, and the candle jar is visible through the figure. |
+| 0:37–0:38 | The ghost vanishes while the candle keeps burning. |
 
-Before you prototype anything, get intimately acquainted with the piece you
-drew. Do real research. You are looking less for trivia than for the *shape of
-the interaction*:
+The timing in the video comes from one take. The operator could change the brightness or color at any moment, hold the ghost on screen, or cue the vanish immediately. [Remastered storyboard](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/storyboard-remaster.pdf) · [Remastered video](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/remaster.MOV) · [Ghost and candle photo](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/remaster.jpg) · [Before-and-after comparison](https://github.com/mc3223/Peppers-Ghost/blob/Fall2026/Lab%201/remaster_comparison.jpg)
 
-- What inputs are available to the user? What responses does the work give?
-- Who is present, and how does the piece color the relationships between them?
-- What is the piece famous for? What are its strengths and its weaknesses?
+![The reflected ghost with the candle visible, followed by the candle alone](https://github.com/mc3223/Peppers-Ghost/raw/Fall2026/Lab%201/remaster_comparison.jpg)
 
-  Sometimes the details of how the interaction worked are lost in history. Try filling it in with your imagination!
+### Reflection
 
-**Describe your masterwork here, in your own words. What is the core interaction
-someone would recognize it by?**
+The biggest improvement came from testing the rig from the viewer’s position. The angled sheet already produced a reflection in the first version, but room light exposed the acrylic edge. Darkening the room and adding the candle made it easier to see the figure as something translucent in the scene. I would film a second take from the side to show exactly where the effect breaks down, then test a version where the ghost reacts when a spectator leans in.
 
-## Part A. Plan
+### Credits
 
-For your masterwork, reconstruct the interaction as a scene:
-
-- **Setting:** Where and when does this interaction happen? (a jungle, a kitchen,
-  a spaceship corridor, a nightclub, a harbor at night)
-- **Players:** Who is involved? Who else is present? Think through everyone in
-  the setting, not just the primary user.
-- **Activity:** What is happening between the players and the light?
-- **Goals:** What is each player trying to do?
-
-**Describe your setting, players, activity, and goals here.**
-
-Now **sketch a 3 storyboards** of the interaction you are recreating. (The number may depend on the thing you drew, but stretch your thinking!) They
-don't need to be beautiful, but they must capture and communicate not only the behavior of the light, but how it affects
-and the people around it. If you're new to storyboarding, read
-[this explanation](https://www.nngroup.com/articles/storyboards-visualize-ideas/).
-
-**Include pictures of your storyboards here.**
-
-Use the storyboards to decide what interaction to prototype.
-
-**Summarize the feedback you got here.**
-
-## Part B. Act out the Interaction
-
-Physically act out the interaction you planned. For now, just pretend the light
-is doing what you've scripted — a person can wave a flashlight, or you can narrate
-it aloud.
-
-**Are there things that seemed better on paper than when acted out?**
-
-**Did new ideas about the piece surface once you were on your feet?**
-
-**Are there key moments in the interaction where things could go in a different direction?**
-Iterate your storyboards to capture key non-sequential aspects of the interaction. 
-
-## Part C. Prototype the Light (light first!)
-
-Use your smartphone as the light of your device. Open the browser on your phone
-to act as the "light," and use the remote control interface on your computer to
-change that light. Code and setup instructions for the *Tinkerbelle* tool are
-[here](https://github.com/IRL-CT/tinkerbelle) (we invented this tool for
-this lab). If you hit technical trouble, a manually or remotely controlled light
-switch, dimmer, or lamp is a fine substitute.
-
-**Get the light interaction working before anything else.** Your grade this week
-rides on the *light* being recognizable — the color, the rhythm, the timing, the
-way it answers a person. Only once your light interaction genuinely reads as your
-masterwork should you consider layering in a second modality (sound, vibration,
-motion). If in doubt, keep polishing the light. The other modalities are next
-week's business.
-
-## Part D. Wizard the Device
-
-Set up a "wizard" arrangement so one person can secretly drive the light while
-another acts with it — this is how you make the device feel alive without
-building any real electronics. (Zoom works well for recording; you can pin the
-video feed of whichever scene you want to capture.)
-
-**Include your first attempts at recording the wizarded set-up here.**
-
-## Part E. (optional) Costume the Device
-
-Only now should you worry about what the device looks like. Costume your phone so it reads
-as the object from your masterwork — HAL's eye, a Simon shell, a paper-lantern
-Tinker Bell, an Ambient Orb, a lighthouse, a jack-o'-lantern, whatever you drew.
-
-Think about the world your device lives in: could that environment overheat it?
-Is water a danger? Does it need to be loud and bright for an emergency, or quiet
-and calm for a bedroom?
-
-**Include sketches/photos of what your device might look like here.**
-
-**What concerns or opportunities shaped the way you designed its look?**
-
-## Part F. Record
-
-**Record your prototyped interaction as a video sketch.** Aim for the bar from
-the top of this lab: a viewer who knows the piece should recognize it; a viewer
-who doesn't should come away understanding what it's famous for. How might you illustrate the non-sequential aspects of the interaction in the sketch?
-
-**Include your video here.**
-
-**Please indicate who you collaborated with on this lab.** Be generous in
-acknowledging their contributions, and credit any other influences (YouTube,
-Github, Twitter, a friend who lent you a lamp) that informed your recreation.
-
----
-
-# Part 2 — ReMastering the light
-
-*This describes the second week's work for this lab activity.*
-
-## Prep (before the next lab)
-
-Find three other groups. (How? Maybe Slack?) Visit their Lab Hub pages, watch their
-videos, and give them reactions and feedback: tell them what you saw happening,
-guess the masterwork and the goals of the characters, and ask about anything that
-wasn't clear.
-
-**Who were the other groups you kibitzed with? Add links to their project pages here.**
-**Summarize the feedback you got from your partners here.**
-
-## Remix, Update, or Critique the Master
-
-Now that you understand your masterwork from the inside, respond to it. Do the
-recreation again, but this time make it your own — pick one of these moves (or
-combine them):
-
-1. **Remix the modality.** Your recreation no longer has to (just) use light. Use
-   vibration, sound, motion, heat — whatever best carries the interaction. Feel
-   free to fork and modify the Tinkerbelle code. (Add your updates to this lab's folder!)
-2. **Update it.** Redesign the piece for today's context, or for a setting its
-   creators never imagined (the piece with roommates in the room, with children
-   present, on a phone, in a car).
-3. **Fix its weaknesses.** You identified this master's strengths and weaknesses
-   in Part 0 — now address a weakness, or push a strength further.
-
-We will grade this second pass with an emphasis on **creativity** and on how well
-your response engages with what your master was really doing.
-
-**Document everything here — especially the storyboard and video. Photos of the
-prototype are great too.**
-
----
-
-
-
-*Assignment lineage: this lab merges "Staging Interaction" (Interactive Lab Hub)
-with "Recreating the Masters" (Interaction Design Studio, Profs. Scott Minneman &
-Wendy Ju). Massive list of interactive light masterworks generated by Claude.ai.*
+Matthias Corkran and I completed this lab together. The storyboards, photos, and recordings linked above are our shared team materials. [Shared Lab 1 documentation](https://github.com/mc3223/Peppers-Ghost/tree/Fall2026/Lab%201) · [Build reference](https://www.instructables.com/Peppers-Ghost-on-a-Budget-Quick-and-Cheap-Ghost-Il/)
